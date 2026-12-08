@@ -1,0 +1,2 @@
+"""KKN PostgreSQL migration runner."""
+

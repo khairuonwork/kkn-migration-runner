@@ -1,0 +1,14 @@
+{
+  "tables": [
+    {
+      "schema": "<schema-aplikasi>",
+      "name": "<nama-tabel>",
+      "id_column": "id",
+      "sequence": "<schema-aplikasi>.<nama-sequence>",
+      "audit_triggers": [
+        "<nama-trigger-audit>"
+      ]
+    }
+  ]
+}
+
